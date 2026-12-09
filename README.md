@@ -6,7 +6,7 @@ Public plugin marketplace for Velox EDI.
 
 ChatGPT workspace admins can import this repository as a plugin marketplace.
 
-- Source: `https://github.com/VeloxEDI/velox-plugins`
+- Source: `https://github.com/VeloxEDI/velox-ai-plugins`
 - Path: leave blank
 - Branch: `main`
 
