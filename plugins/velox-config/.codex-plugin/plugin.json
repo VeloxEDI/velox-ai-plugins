@@ -6,7 +6,7 @@
     "name": "Velox EDI"
   },
   "homepage": "https://docs.veloxedi.com/",
-  "repository": "https://github.com/VeloxEDI/velox-plugins",
+  "repository": "https://github.com/VeloxEDI/velox-ai-plugins",
   "license": "Proprietary",
   "keywords": [
     "velox",
