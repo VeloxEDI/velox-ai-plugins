@@ -100,7 +100,7 @@ Only emit these properties when supported by the relevant object/pattern; do not
 
 - Prefer patterns verified in `VeloxEDI/velox-ai-info` or an existing customer config.
 - Preserve object/class/property names exactly as supported by Velox.
-- Keep customer repository access read-only.
+- Read customer configuration exports as context. Maintain authorised topic notes under `kb/`.
 - Generate a complete `.CFG` file for import rather than GitHub changes.
 - Use fresh object identities for new independently-created objects where required.
 - Preserve required cross-references between objects consistently throughout the file.

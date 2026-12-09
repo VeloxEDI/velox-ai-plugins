@@ -1,7 +1,7 @@
 {
   "name": "velox-config",
   "version": "0.1.0",
-  "description": "Understand, review, troubleshoot, and create importable Velox configuration using shared Velox documentation and optional read-only customer GitHub configuration.",
+  "description": "Understand, review, troubleshoot, and create importable Velox configuration using shared documentation and customer knowledge notes.",
   "author": {
     "name": "Velox EDI"
   },
@@ -21,7 +21,7 @@
   "interface": {
     "displayName": "Velox Config",
     "shortDescription": "Understand and create Velox configuration",
-    "longDescription": "Use Velox Config to understand existing Velox Flows, actions, scripts, mappings and schedules, or create new importable .CFG configuration. It uses VeloxEDI/velox-ai-info as shared knowledge when GitHub is connected and can optionally inspect one designated customer configuration repository as read-only context. It never writes configuration changes back to GitHub.",
+    "longDescription": "Understand Velox Flows, actions, scripts, mappings and schedules, or create importable .CFG files. Maintain local notes for a designated customer configuration and contribute shared findings through new or existing pull requests.",
     "developerName": "Velox EDI",
     "category": "Developer Tools",
     "capabilities": [

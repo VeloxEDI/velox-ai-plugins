@@ -1,6 +1,6 @@
 ---
 name: velox-config
-description: Create, explain, review, and troubleshoot Velox configuration. Use for questions about Velox Flows, actions, definitions, scripts, mappings, schedules, or customer-specific configuration, and for generating importable Velox .CFG files. Always use VeloxEDI/velox-ai-info as the shared Velox knowledge source when GitHub is available. Optionally use one explicitly designated customer configuration repository as read-only context. Never modify GitHub; generated configuration must be returned as new .CFG file(s) for the user to import into Velox.
+description: Create, explain, review, and troubleshoot Velox configuration. Use for questions about Velox Flows, actions, definitions, scripts, mappings, schedules, customer configuration and importable .CFG files. Use VeloxEDI/velox-ai-info for shared knowledge and one designated customer configuration as local context. Maintain knowledge notes within authorised access and return generated configuration as new .CFG files for import.
 ---
 
 # Velox Config
@@ -11,11 +11,12 @@ Use this skill to understand existing Velox configuration and create new importa
 
 1. Treat `VeloxEDI/velox-ai-info` as the shared source of truth for current Velox documentation, conventions, Code Library functions, and examples. Search it when the connected GitHub app is available and the task depends on Velox-specific behaviour.
 2. A customer configuration repository is optional. If the user designates one, use only that repository for customer-specific configuration context.
-3. Treat every customer repository as read-only. Never create, update, commit, push, branch, open a PR, or otherwise modify it.
+3. Read configuration exports and maintain the designated environment's `kb/` Markdown. Consult relevant notes first. When a task yields durable customer knowledge, use the advertised `read_config_note` and `save_config_note` tools or an authorised writable checkout to reconcile the topic without waiting for a reminder. Keep user edits, provenance and verification status. Users can edit notes and remind their agent to record decisions.
 4. Never search or use another customer's repository while working in a customer context.
 5. If no customer repository is available, create configuration from the user's requirements plus shared Velox knowledge and the bundled CFG format reference.
 6. Return newly created configuration as one or more `.CFG` files for the user to import into Velox. Do not present a GitHub write as the delivery mechanism.
 7. Do not invent unsupported Velox properties, classes, enums, scripting functions, or import semantics. Verify against `velox-ai-info`, the customer's existing config, or the bundled example before using them.
+8. For an important lesson applicable across customers, prepare a separate public-safe explanation using synthetic examples. Search existing documentation and open PRs. Where authorised, extend a matching PR with a commit or comment, otherwise open a focused PR on a staff branch or contributor fork. Direct changes to mirrored documentation to its owning source. Report the link or missing access. Keep customer information private.
 
 ## Workflow
 

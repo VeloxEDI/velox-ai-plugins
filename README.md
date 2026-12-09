@@ -16,4 +16,4 @@ The marketplace manifest is `.agents/plugins/marketplace.json`.
 
 ### Velox Config
 
-Understand existing Velox configuration and create new importable Velox `.CFG` files. GitHub is used only as a read-only source of shared Velox documentation and, optionally, one designated customer configuration repository.
+Understand existing Velox configuration and create new importable Velox `.CFG` files. Agents can maintain notes in one designated customer configuration and contribute public-safe shared findings through GitHub pull requests.
