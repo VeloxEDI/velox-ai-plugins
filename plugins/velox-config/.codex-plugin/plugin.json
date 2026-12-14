@@ -1,7 +1,7 @@
 {
   "name": "velox-config",
-  "version": "0.1.0",
-  "description": "Understand, review, troubleshoot, and create importable Velox configuration using shared documentation and customer knowledge notes.",
+  "version": "0.2.0",
+  "description": "Install Velox on Windows and understand, review, troubleshoot, and create importable Velox configuration using shared documentation and customer knowledge notes.",
   "author": {
     "name": "Velox EDI"
   },

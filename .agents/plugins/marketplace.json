@@ -6,7 +6,7 @@
     "plugins": [
         {
             "name": "velox-config",
-            "description": "Understand, review, troubleshoot, and create importable Velox configuration.",
+            "description": "Install Velox on Windows and understand, review, troubleshoot, and create importable Velox configuration.",
             "source": {
                 "source": "local",
                 "path": "./plugins/velox-config"

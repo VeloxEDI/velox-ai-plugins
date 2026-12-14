@@ -1,0 +1,5 @@
+interface:
+  display_name: "Install Velox"
+  short_description: "Install Velox on a Windows computer"
+policy:
+  allow_implicit_invocation: true

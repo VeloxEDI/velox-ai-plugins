@@ -5,6 +5,7 @@ Velox Config helps users understand, review, troubleshoot, and create Velox conf
 ## Included
 
 - `skills/velox-config/` - the Velox Config skill.
+- `skills/velox-install/` - prepare first-install answers and deploy a compatible Velox release on Windows.
 - `.app.json` - references ChatGPT's GitHub connector.
 - `.codex-plugin/plugin.json` - native plugin metadata.
 
